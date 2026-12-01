@@ -1,0 +1,12 @@
+{
+  "name": "pianochordlab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PianoChordLab – free interactive piano tools, chords, scales and lessons",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx --yes serve dist"
+  },
+  "engines": { "node": ">=18" }
+}
