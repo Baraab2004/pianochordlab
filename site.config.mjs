@@ -10,7 +10,7 @@ export default {
   // Pen name of the author (shown on articles and the About page).
   author: 'The PianoChordLab Team',
   // Email shown on the Contact page. Put a real inbox you check.
-  email: '',
+  email: 'alhayyatbaraa@gmail.com',
   // Google AdSense publisher ID. The AdSense script (Auto ads) and ads.txt are generated only when this is set.
   adsenseClient: 'ca-pub-5922202492428430',
   // Optional: Google Search Console verification code (the content="..." value of the meta tag).
